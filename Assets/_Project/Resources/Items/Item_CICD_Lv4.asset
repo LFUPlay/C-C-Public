@@ -1,0 +1,36 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bccc67d75fde124cae8ce37b4f2f31f, type: 3}
+  m_Name: Item_CICD_Lv4
+  m_EditorClassIdentifier: Assembly-CSharp::CC.Systems.Project.ItemDefinitionSO
+  itemId: item_cicd_lv4
+  itemName: "\u0E23\u0E30\u0E1A\u0E1A CI/CD \u0E2D\u0E31\u0E15\u0E42\u0E19\u0E21\u0E31\u0E15\u0E34\u0E2A\u0E21\u0E1A\u0E39\u0E23\u0E13\u0E4C\u0E41\u0E1A\u0E1A
+    (Lv.4 Full Auto)"
+  description: "\u0E23\u0E30\u0E1A\u0E1A\u0E2D\u0E31\u0E15\u0E42\u0E19\u0E21\u0E31\u0E15\u0E34\u0E40\u0E15\u0E47\u0E21\u0E23\u0E39\u0E1B\u0E41\u0E1A\u0E1A:
+    \u0E17\u0E38\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07\u0E17\u0E35\u0E48\u0E40\u0E02\u0E35\u0E22\u0E19\u0E42\u0E04\u0E49\u0E14
+    \u0E23\u0E30\u0E1A\u0E1A\u0E08\u0E30\u0E1C\u0E48\u0E32\u0E19\u0E21\u0E34\u0E19\u0E34\u0E40\u0E01\u0E21\u0E14\u0E49\u0E27\u0E22
+    Perfect \u0E2D\u0E31\u0E15\u0E42\u0E19\u0E21\u0E31\u0E15\u0E34 100%!"
+  icon: {fileID: 0}
+  itemType: 1
+  storeType: 2
+  price: 1200
+  devFatigueRecovery: 0
+  heroineFatigueRecovery: 0
+  affectionBonus: 0
+  trustBonus: 0
+  houseworkSkillBonus: 0
+  devEfficiencyBoost: 0
+  artistEfficiencyBoost: 0
+  devFatigueReductionRate: 0
+  heroineFatigueReductionRate: 0
+  requiredCodingSkillLevel: 3
+  codingSkillLevelGrant: 4

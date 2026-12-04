@@ -1,0 +1,2968 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: CC_Dialogue Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: CC_Dialogue
+  m_TableCollectionNameGuidString: 010a9ce5a08044248b79b7ad0b51591a
+  m_Entries:
+  - m_Id: 8748802048
+    m_Key: line:77b9666a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632540
+  - m_Id: 8811716608
+    m_Key: line:e189611d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632541
+  - m_Id: 8811716609
+    m_Key: line:5bd86884
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632542
+  - m_Id: 8811716610
+    m_Key: line:cde86ff3
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632543
+  - m_Id: 8811716611
+    m_Key: line:6e7d0b6d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632544
+  - m_Id: 8811716612
+    m_Key: line:f84d0c1a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632545
+  - m_Id: 8811716613
+    m_Key: line:421c0583
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632546
+  - m_Id: 8811716614
+    m_Key: line:d42c02f4
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632547
+  - m_Id: 8811716615
+    m_Key: line:4531bd64
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632548
+  - m_Id: 8811716616
+    m_Key: line:d301ba13
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632549
+  - m_Id: 8811716617
+    m_Key: line:466ccb23
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632550
+  - m_Id: 8811716618
+    m_Key: line:d05ccc54
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632551
+  - m_Id: 8811716619
+    m_Key: line:6a0dc5cd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632552
+  - m_Id: 8811716620
+    m_Key: line:fc3dc2ba
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632553
+  - m_Id: 8811716621
+    m_Key: line:5fa8a624
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632554
+  - m_Id: 8811716622
+    m_Key: line:c998a153
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632555
+  - m_Id: 8811716623
+    m_Key: line:73c9a8ca
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632556
+  - m_Id: 8811716624
+    m_Key: line:75653c4c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632557
+  - m_Id: 8811716625
+    m_Key: line:e47883dc
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632558
+  - m_Id: 8811716626
+    m_Key: line:724884ab
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632559
+  - m_Id: 8811716627
+    m_Key: line:15a375f9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632560
+  - m_Id: 8811716628
+    m_Key: line:8393728e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632561
+  - m_Id: 8811716629
+    m_Key: line:39c27b17
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632562
+  - m_Id: 8811716630
+    m_Key: line:aff27c60
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632563
+  - m_Id: 8811716631
+    m_Key: line:0c6718fe
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632564
+  - m_Id: 8811716632
+    m_Key: line:9a571f89
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632565
+  - m_Id: 8811716633
+    m_Key: line:20061610
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632566
+  - m_Id: 8811716634
+    m_Key: line:b6361167
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632567
+  - m_Id: 8811716635
+    m_Key: line:272baef7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632568
+  - m_Id: 8811716636
+    m_Key: line:b11ba980
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632569
+  - m_Id: 8811716637
+    m_Key: line:54926ee0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632570
+  - m_Id: 8811716638
+    m_Key: line:c2a26997
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632571
+  - m_Id: 8811716639
+    m_Key: line:78f3600e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632572
+  - m_Id: 8811716640
+    m_Key: line:eec36779
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632573
+  - m_Id: 8811716641
+    m_Key: line:4d5603e7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632574
+  - m_Id: 8811716642
+    m_Key: line:db660490
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632575
+  - m_Id: 8811716643
+    m_Key: line:61370d09
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632576
+  - m_Id: 8811716644
+    m_Key: line:f7070a7e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632577
+  - m_Id: 8811716645
+    m_Key: line:661ab5ee
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632578
+  - m_Id: 8811716646
+    m_Key: line:f02ab299
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632579
+  - m_Id: 8811716647
+    m_Key: line:dcf68229
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632580
+  - m_Id: 8811716648
+    m_Key: line:4ac6855e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632581
+  - m_Id: 8811716649
+    m_Key: line:f0978cc7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632582
+  - m_Id: 8811716650
+    m_Key: line:66a78bb0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632583
+  - m_Id: 8811716651
+    m_Key: line:c532ef2e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632584
+  - m_Id: 8811716652
+    m_Key: line:5302e859
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632585
+  - m_Id: 8811716653
+    m_Key: line:e953e1c0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632586
+  - m_Id: 8811716654
+    m_Key: line:7f63e6b7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632587
+  - m_Id: 8811716655
+    m_Key: line:ee7e5927
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632588
+  - m_Id: 8811716656
+    m_Key: line:784e5e50
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632589
+  - m_Id: 8811716657
+    m_Key: line:9dc79930
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632590
+  - m_Id: 8811716658
+    m_Key: line:0bf79e47
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632591
+  - m_Id: 8811716659
+    m_Key: line:b1a697de
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632592
+  - m_Id: 8811716660
+    m_Key: line:279690a9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632593
+  - m_Id: 8811716661
+    m_Key: line:8403f437
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632594
+  - m_Id: 8811716662
+    m_Key: line:1233f340
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632595
+  - m_Id: 8811716663
+    m_Key: line:a862fad9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632596
+  - m_Id: 8811716664
+    m_Key: line:3e52fdae
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632597
+  - m_Id: 8811716665
+    m_Key: line:77d1e108
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632598
+  - m_Id: 8811716666
+    m_Key: line:e1e1e67f
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632599
+  - m_Id: 8811716667
+    m_Key: line:860a172d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632600
+  - m_Id: 8811716668
+    m_Key: line:103a105a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632601
+  - m_Id: 8811716669
+    m_Key: line:aa6b19c3
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632602
+  - m_Id: 8811716670
+    m_Key: line:3c5b1eb4
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632603
+  - m_Id: 8811716671
+    m_Key: line:9fce7a2a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632604
+  - m_Id: 8811716672
+    m_Key: line:09fe7d5d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632605
+  - m_Id: 8811716673
+    m_Key: line:b3af74c4
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632606
+  - m_Id: 8811716674
+    m_Key: line:259f73b3
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632607
+  - m_Id: 8811716675
+    m_Key: line:b482cc23
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632608
+  - m_Id: 8811716676
+    m_Key: line:22b2cb54
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632609
+  - m_Id: 8811716677
+    m_Key: line:c73b0c34
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632610
+  - m_Id: 8811716678
+    m_Key: line:510b0b43
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632611
+  - m_Id: 8811716679
+    m_Key: line:eb5a02da
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632612
+  - m_Id: 8811716680
+    m_Key: line:7d6a05ad
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632613
+  - m_Id: 8811716681
+    m_Key: line:deff6133
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632614
+  - m_Id: 8811716682
+    m_Key: line:48cf6644
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632615
+  - m_Id: 8811716683
+    m_Key: line:f29e6fdd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632616
+  - m_Id: 8811716684
+    m_Key: line:64ae68aa
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632617
+  - m_Id: 8811716685
+    m_Key: line:c5464744
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632618
+  - m_Id: 8811716686
+    m_Key: line:53764033
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632619
+  - m_Id: 8811716687
+    m_Key: line:38d204cd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632620
+  - m_Id: 8811716688
+    m_Key: line:aee203ba
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632621
+  - m_Id: 8811716689
+    m_Key: line:14b30a23
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632622
+  - m_Id: 8811716690
+    m_Key: line:82830d54
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632623
+  - m_Id: 8811716691
+    m_Key: line:211669ca
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632624
+  - m_Id: 8811716692
+    m_Key: line:b7266ebd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632625
+  - m_Id: 8811716693
+    m_Key: line:0d776724
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632626
+  - m_Id: 8811716694
+    m_Key: line:9b476053
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632627
+  - m_Id: 8811716695
+    m_Key: line:0a5adfc3
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632628
+  - m_Id: 8811716696
+    m_Key: line:e9cade5b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632629
+  - m_Id: 8811716697
+    m_Key: line:0c43193b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632630
+  - m_Id: 8811716698
+    m_Key: line:9a731e4c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632631
+  - m_Id: 8811716699
+    m_Key: line:202217d5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632632
+  - m_Id: 8811716700
+    m_Key: line:b61210a2
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632633
+  - m_Id: 8811716701
+    m_Key: line:1587743c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632634
+  - m_Id: 8811716702
+    m_Key: line:83b7734b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632635
+  - m_Id: 8811716703
+    m_Key: line:e22aabc8
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632636
+  - m_Id: 8811716704
+    m_Key: line:741aacbf
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632637
+  - m_Id: 8811716705
+    m_Key: line:e507132f
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632638
+  - m_Id: 8811716706
+    m_Key: line:73371458
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632639
+  - m_Id: 8811716707
+    m_Key: line:61015ee2
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632640
+  - m_Id: 8811716708
+    m_Key: line:f7315995
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632641
+  - m_Id: 8811716709
+    m_Key: line:4d60500c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632642
+  - m_Id: 8811716710
+    m_Key: line:db50577b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632643
+  - m_Id: 8811716711
+    m_Key: line:ec467237
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632644
+  - m_Id: 8811716712
+    m_Key: line:7a767540
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632645
+  - m_Id: 8811716713
+    m_Key: line:c0277cd9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632646
+  - m_Id: 8811716714
+    m_Key: line:56177bae
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632647
+  - m_Id: 8811716715
+    m_Key: line:c70ac43e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632648
+  - m_Id: 8811716716
+    m_Key: line:513ac349
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632649
+  - m_Id: 8811716717
+    m_Key: line:b4b30429
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632650
+  - m_Id: 8811716718
+    m_Key: line:2283035e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632651
+  - m_Id: 8811716719
+    m_Key: line:98d20ac7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632652
+  - m_Id: 8811716720
+    m_Key: line:0ee20db0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632653
+  - m_Id: 8811716721
+    m_Key: line:ad77692e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632654
+  - m_Id: 8811716722
+    m_Key: line:3b476e59
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632655
+  - m_Id: 8811716723
+    m_Key: line:811667c0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632656
+  - m_Id: 8811716724
+    m_Key: line:172660b7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632657
+  - m_Id: 8811716725
+    m_Key: line:863bdf27
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632658
+  - m_Id: 8811716726
+    m_Key: line:100bd850
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632659
+  - m_Id: 8811716727
+    m_Key: line:77e02902
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632660
+  - m_Id: 8811716728
+    m_Key: line:e1d02e75
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632661
+  - m_Id: 8811716729
+    m_Key: line:5b8127ec
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632662
+  - m_Id: 8811716730
+    m_Key: line:cdb1209b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632663
+  - m_Id: 8811716731
+    m_Key: line:6e244405
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632664
+  - m_Id: 8811716732
+    m_Key: line:f8144372
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632665
+  - m_Id: 8811716733
+    m_Key: line:42454aeb
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632666
+  - m_Id: 8811716734
+    m_Key: line:d4754d9c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632667
+  - m_Id: 8811716735
+    m_Key: line:4568f20c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632668
+  - m_Id: 8811716736
+    m_Key: line:d358f57b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632669
+  - m_Id: 8811716737
+    m_Key: line:36d1321b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632670
+  - m_Id: 8811716738
+    m_Key: line:93e0e695
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632671
+  - m_Id: 8811716739
+    m_Key: line:29b1ef0c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632672
+  - m_Id: 8811716740
+    m_Key: line:bf81e87b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632673
+  - m_Id: 8811716741
+    m_Key: line:1c148ce5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632674
+  - m_Id: 8811716742
+    m_Key: line:8a248b92
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632675
+  - m_Id: 8811716743
+    m_Key: line:3075820b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632676
+  - m_Id: 8811716744
+    m_Key: line:a645857c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632677
+  - m_Id: 8811716745
+    m_Key: line:37583aec
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632678
+  - m_Id: 8811716746
+    m_Key: line:a1683d9b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632679
+  - m_Id: 8811716747
+    m_Key: line:c246a0ad
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632680
+  - m_Id: 8811716748
+    m_Key: line:5476a7da
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632681
+  - m_Id: 8811716749
+    m_Key: line:ee27ae43
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632682
+  - m_Id: 8811716750
+    m_Key: line:7817a934
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632683
+  - m_Id: 8811716751
+    m_Key: line:db82cdaa
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632684
+  - m_Id: 8811716752
+    m_Key: line:4db2cadd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632685
+  - m_Id: 8811716753
+    m_Key: line:f7e3c344
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632686
+  - m_Id: 8811716754
+    m_Key: line:40a60ad4
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632687
+  - m_Id: 8811716755
+    m_Key: line:d1bbb544
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632688
+  - m_Id: 8811716756
+    m_Key: line:478bb233
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632689
+  - m_Id: 8811716757
+    m_Key: line:a2027553
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632690
+  - m_Id: 8811716758
+    m_Key: line:34327224
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632691
+  - m_Id: 8811716759
+    m_Key: line:8e637bbd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632692
+  - m_Id: 8811716760
+    m_Key: line:18537cca
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632693
+  - m_Id: 8811716761
+    m_Key: line:bbc61854
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632694
+  - m_Id: 8811716762
+    m_Key: line:2df61f23
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632695
+  - m_Id: 8811716763
+    m_Key: line:97a716ba
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632696
+  - m_Id: 8811716764
+    m_Key: line:019711cd
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632697
+  - m_Id: 8811716765
+    m_Key: line:908aae5d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632698
+  - m_Id: 8811716766
+    m_Key: line:06baa92a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632699
+  - m_Id: 8811716767
+    m_Key: line:61515878
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632700
+  - m_Id: 8811716768
+    m_Key: line:f7615f0f
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632701
+  - m_Id: 8811716769
+    m_Key: line:68e4dd9e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632702
+  - m_Id: 8811716770
+    m_Key: line:fed4dae9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632703
+  - m_Id: 8811716771
+    m_Key: line:5d41be77
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632704
+  - m_Id: 8811716772
+    m_Key: line:cb71b900
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632705
+  - m_Id: 8811716773
+    m_Key: line:7120b099
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632706
+  - m_Id: 8811716774
+    m_Key: line:e710b7ee
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632707
+  - m_Id: 8811716775
+    m_Key: line:760d087e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632708
+  - m_Id: 8811716776
+    m_Key: line:e03d0f09
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632709
+  - m_Id: 8811716777
+    m_Key: line:05b4c869
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632710
+  - m_Id: 8811716778
+    m_Key: line:9384cf1e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632711
+  - m_Id: 8811716779
+    m_Key: line:29d5c687
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632712
+  - m_Id: 8811716780
+    m_Key: line:bfe5c1f0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632713
+  - m_Id: 8811716781
+    m_Key: line:1c70a56e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632714
+  - m_Id: 8811716782
+    m_Key: line:8a40a219
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632715
+  - m_Id: 8811716783
+    m_Key: line:3011ab80
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632716
+  - m_Id: 8811716784
+    m_Key: line:09cc5d3a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632717
+  - m_Id: 8811716785
+    m_Key: line:98d1e2aa
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632718
+  - m_Id: 8811716786
+    m_Key: line:0b17abeb
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632719
+  - m_Id: 8811716787
+    m_Key: line:60b3ef15
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632720
+  - m_Id: 8811716788
+    m_Key: line:f683e862
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632721
+  - m_Id: 8811716789
+    m_Key: line:4cd2e1fb
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632722
+  - m_Id: 8811716790
+    m_Key: line:dae2e68c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632723
+  - m_Id: 8811716791
+    m_Key: line:79778212
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632724
+  - m_Id: 8811716792
+    m_Key: line:ef478565
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632725
+  - m_Id: 8811716793
+    m_Key: line:55168cfc
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632726
+  - m_Id: 8811716794
+    m_Key: line:c3268b8b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632727
+  - m_Id: 8811716795
+    m_Key: line:523b341b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632728
+  - m_Id: 8811716796
+    m_Key: line:c40b336c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632729
+  - m_Id: 8811716797
+    m_Key: line:2182f40c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632730
+  - m_Id: 8811716798
+    m_Key: line:b7b2f37b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632731
+  - m_Id: 8811716799
+    m_Key: line:0de3fae2
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632732
+  - m_Id: 8811716800
+    m_Key: line:9bd3fd95
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632733
+  - m_Id: 8811716801
+    m_Key: line:3846990b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632734
+  - m_Id: 8811716802
+    m_Key: line:ae769e7c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632735
+  - m_Id: 8811716803
+    m_Key: line:142797e5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632736
+  - m_Id: 8811716804
+    m_Key: line:82179092
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632737
+  - m_Id: 8811716805
+    m_Key: line:130a2f02
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632738
+  - m_Id: 8811716806
+    m_Key: line:853a2875
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632739
+  - m_Id: 8811716807
+    m_Key: line:318770df
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632740
+  - m_Id: 8811716808
+    m_Key: line:a7b777a8
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632741
+  - m_Id: 8811716809
+    m_Key: line:1de67e31
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632742
+  - m_Id: 8811716810
+    m_Key: line:8bd67946
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632743
+  - m_Id: 8811716811
+    m_Key: line:28431dd8
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632744
+  - m_Id: 8811716812
+    m_Key: line:be731aaf
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632745
+  - m_Id: 8811716813
+    m_Key: line:04221336
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632746
+  - m_Id: 8811716814
+    m_Key: line:92121441
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632747
+  - m_Id: 8811716815
+    m_Key: line:030fabd1
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632748
+  - m_Id: 8811716816
+    m_Key: line:953faca6
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632749
+  - m_Id: 8811716817
+    m_Key: line:70b66bc6
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632750
+  - m_Id: 8811716818
+    m_Key: line:95bd39b5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632751
+  - m_Id: 8811716819
+    m_Key: line:2fec302c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632752
+  - m_Id: 8811716820
+    m_Key: line:b9dc375b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632753
+  - m_Id: 8811716821
+    m_Key: line:a101bb07
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632754
+  - m_Id: 8811716822
+    m_Key: line:3731bc70
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632755
+  - m_Id: 8811716823
+    m_Key: line:8d60b5e9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632756
+  - m_Id: 8811716824
+    m_Key: line:4c949039
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632757
+  - m_Id: 8811716825
+    m_Key: line:dd892fa9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632758
+  - m_Id: 8811716826
+    m_Key: line:4bb928de
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632759
+  - m_Id: 8811716827
+    m_Key: line:a21ff1ab
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632760
+  - m_Id: 8811716828
+    m_Key: line:342ff6dc
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632761
+  - m_Id: 8811716829
+    m_Key: line:8e7eff45
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632762
+  - m_Id: 8811716830
+    m_Key: line:ce48e394
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632763
+  - m_Id: 8811716831
+    m_Key: line:6ddd870a
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632764
+  - m_Id: 8811716832
+    m_Key: line:684edb67
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632765
+  - m_Id: 8811716833
+    m_Key: line:d94dcf5d
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632766
+  - m_Id: 8811716834
+    m_Key: line:082ba913
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632767
+  - m_Id: 8811716835
+    m_Key: line:99361683
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632768
+  - m_Id: 8811716836
+    m_Key: line:0f0611f4
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632769
+  - m_Id: 8811716837
+    m_Key: line:b708d96e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632770
+  - m_Id: 8811716838
+    m_Key: line:2138de19
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632771
+  - m_Id: 8811716839
+    m_Key: line:9b69d780
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632772
+  - m_Id: 8811716840
+    m_Key: line:2ab7a624
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632773
+  - m_Id: 8811716841
+    m_Key: line:8f86eae6
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632774
+  - m_Id: 8811716842
+    m_Key: line:117117ef
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632775
+  - m_Id: 8811716843
+    m_Key: line:ab201e76
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632776
+  - m_Id: 8811716844
+    m_Key: line:3d101901
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632777
+  - m_Id: 8811716845
+    m_Key: line:ac0da691
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632778
+  - m_Id: 8811716846
+    m_Key: line:3a3da1e6
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632779
+  - m_Id: 8811716847
+    m_Key: line:59133cd0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632780
+  - m_Id: 8811716848
+    m_Key: line:cf233ba7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632781
+  - m_Id: 8811716849
+    m_Key: line:7572323e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632782
+  - m_Id: 8811716850
+    m_Key: line:e3423549
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632783
+  - m_Id: 8811716851
+    m_Key: line:40d751d7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632784
+  - m_Id: 8811716852
+    m_Key: line:d6e756a0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632785
+  - m_Id: 8811716853
+    m_Key: line:6cb65f39
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632786
+  - m_Id: 8811716854
+    m_Key: line:fa86584e
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632787
+  - m_Id: 8811716855
+    m_Key: line:6b9be7de
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632788
+  - m_Id: 8811716856
+    m_Key: line:fdabe0a9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632789
+  - m_Id: 8811716857
+    m_Key: line:182227c9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632790
+  - m_Id: 8811716858
+    m_Key: line:8e1220be
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632791
+  - m_Id: 8811716859
+    m_Key: line:34432927
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632792
+  - m_Id: 8811716860
+    m_Key: line:a2732e50
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632793
+  - m_Id: 8811716861
+    m_Key: line:01e64ace
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632794
+  - m_Id: 8811716862
+    m_Key: line:97d64db9
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632795
+  - m_Id: 8811716863
+    m_Key: line:2d874420
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632796
+  - m_Id: 8811716864
+    m_Key: line:bbb74357
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632797
+  - m_Id: 8811716865
+    m_Key: line:2aaafcc7
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632798
+  - m_Id: 8811716866
+    m_Key: line:bc9afbb0
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632799
+  - m_Id: 8811716867
+    m_Key: line:db710ae2
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632800
+  - m_Id: 8811716868
+    m_Key: line:4d410d95
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632801
+  - m_Id: 8811716869
+    m_Key: line:f710040c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632802
+  - m_Id: 8811716870
+    m_Key: line:6120037b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632803
+  - m_Id: 8811716871
+    m_Key: line:c2b567e5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632804
+  - m_Id: 8811716872
+    m_Key: line:54856092
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632805
+  - m_Id: 8811716873
+    m_Key: line:eed4690b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632806
+  - m_Id: 8811716874
+    m_Key: line:78e46e7c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632807
+  - m_Id: 8811716875
+    m_Key: line:e9f9d1ec
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632808
+  - m_Id: 8811716876
+    m_Key: line:7fc9d69b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632809
+  - m_Id: 8811716877
+    m_Key: line:9a4011fb
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632810
+  - m_Id: 8811716878
+    m_Key: line:0c70168c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632811
+  - m_Id: 8811716879
+    m_Key: line:b6211f15
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632812
+  - m_Id: 8811716880
+    m_Key: line:20111862
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632813
+  - m_Id: 8811716881
+    m_Key: line:83847cfc
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632814
+  - m_Id: 8811716882
+    m_Key: line:15b47b8b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632815
+  - m_Id: 8811716883
+    m_Key: line:afe57212
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632816
+  - m_Id: 8811716884
+    m_Key: line:39d57565
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632817
+  - m_Id: 8811716885
+    m_Key: line:a8c8caf5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632818
+  - m_Id: 8811716886
+    m_Key: line:3ef8cd82
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632819
+  - m_Id: 8811716887
+    m_Key: line:555c897c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632820
+  - m_Id: 8811716888
+    m_Key: line:c36c8e0b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632821
+  - m_Id: 8811716889
+    m_Key: line:793d8792
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632822
+  - m_Id: 8811716890
+    m_Key: line:ef0d80e5
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632823
+  - m_Id: 8811716891
+    m_Key: line:4c98e47b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632824
+  - m_Id: 8811716892
+    m_Key: line:daa8e30c
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632825
+  - m_Id: 8811716893
+    m_Key: line:60f9ea95
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632826
+  - m_Id: 8811716894
+    m_Key: line:f6c9ede2
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632827
+  - m_Id: 8811716895
+    m_Key: line:67d45272
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632828
+  - m_Id: 8811716896
+    m_Key: line:f1e45505
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632829
+  - m_Id: 8811716897
+    m_Key: line:146d9265
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632830
+  - m_Id: 8811716898
+    m_Key: line:825d9512
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632831
+  - m_Id: 8811716899
+    m_Key: line:380c9c8b
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632832
+  - m_Id: 8811716900
+    m_Key: line:ae3c9bfc
+    m_Metadata:
+      m_Items:
+      - rid: 4600819629494632833
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4600819629494632539
+  references:
+    version: 2
+    RefIds:
+    - rid: 4600819629494632539
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1796323287364
+    - rid: 4600819629494632540
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632541
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632542
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632543
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632544
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632545
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632546
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632547
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632548
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632549
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632550
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632551
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632552
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632553
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632554
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632555
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632556
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_Briefing
+        tags: []
+    - rid: 4600819629494632557
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632558
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632559
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632560
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632561
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632562
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632563
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632564
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632565
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632566
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632567
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632568
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632569
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632570
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632571
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632572
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632573
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632574
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632575
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632576
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632577
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632578
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632579
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day1_BalconyTalk
+        tags: []
+    - rid: 4600819629494632580
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632581
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632582
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632583
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632584
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632585
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632586
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632587
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632588
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632589
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632590
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632591
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632592
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632593
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632594
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632595
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632596
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632597
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day2_Caretaking
+        tags: []
+    - rid: 4600819629494632598
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632599
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632600
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632601
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632602
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632603
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632604
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632605
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632606
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632607
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632608
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632609
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632610
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632611
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632612
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632613
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632614
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632615
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632616
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632617
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day3_ComedyService
+        tags: []
+    - rid: 4600819629494632618
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632619
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632620
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632621
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632622
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632623
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632624
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632625
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632626
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632627
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632628
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day4_Outing
+        tags: []
+    - rid: 4600819629494632629
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632630
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632631
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632632
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632633
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632634
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632635
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage
+        tags: []
+    - rid: 4600819629494632636
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632637
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632638
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632639
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632640
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632641
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632642
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632643
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day5_ShoulderMassage_After
+        tags: []
+    - rid: 4600819629494632644
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632645
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632646
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632647
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632648
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632649
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632650
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632651
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632652
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632653
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632654
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632655
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632656
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632657
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632658
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632659
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632660
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632661
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632662
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632663
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632664
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632665
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632666
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632667
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632668
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632669
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632670
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day6_NavySecret
+        tags: []
+    - rid: 4600819629494632671
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632672
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632673
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632674
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632675
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632676
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632677
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632678
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632679
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632680
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632681
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632682
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632683
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632684
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632685
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632686
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Event_Day7_Playtest
+        tags: []
+    - rid: 4600819629494632687
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632688
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632689
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632690
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632691
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632692
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632693
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632694
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632695
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632696
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632697
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632698
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632699
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632700
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632701
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Morning
+        tags: []
+    - rid: 4600819629494632702
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632703
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632704
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632705
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632706
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632707
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632708
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632709
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632710
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632711
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632712
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632713
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632714
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632715
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632716
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Lunch
+        tags: []
+    - rid: 4600819629494632717
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Day1_Lunch_Return
+        tags: []
+    - rid: 4600819629494632718
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Day1_Lunch_Return
+        tags: []
+    - rid: 4600819629494632719
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632720
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632721
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632722
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632723
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632724
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632725
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632726
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632727
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632728
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632729
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632730
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632731
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632732
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632733
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632734
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632735
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632736
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632737
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632738
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632739
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632740
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632741
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632742
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632743
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632744
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632745
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632746
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632747
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632748
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632749
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632750
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Daily_Dinner
+        tags: []
+    - rid: 4600819629494632751
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Morning
+        tags: []
+    - rid: 4600819629494632752
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Morning
+        tags: []
+    - rid: 4600819629494632753
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Morning
+        tags: []
+    - rid: 4600819629494632754
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Work
+        tags: []
+    - rid: 4600819629494632755
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Work
+        tags: []
+    - rid: 4600819629494632756
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Work
+        tags: []
+    - rid: 4600819629494632757
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Evening
+        tags: []
+    - rid: 4600819629494632758
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Evening
+        tags: []
+    - rid: 4600819629494632759
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Evening
+        tags: []
+    - rid: 4600819629494632760
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Night
+        tags: []
+    - rid: 4600819629494632761
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Night
+        tags: []
+    - rid: 4600819629494632762
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Chat_Night
+        tags: []
+    - rid: 4600819629494632763
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_DevelopGame
+        tags: []
+    - rid: 4600819629494632764
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_DevelopGame
+        tags: []
+    - rid: 4600819629494632765
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Freelance
+        tags: []
+    - rid: 4600819629494632766
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_RestAndTea
+        tags: []
+    - rid: 4600819629494632767
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Chat
+        tags: []
+    - rid: 4600819629494632768
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Chat
+        tags: []
+    - rid: 4600819629494632769
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Chat
+        tags: []
+    - rid: 4600819629494632770
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Skinship
+        tags: []
+    - rid: 4600819629494632771
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Skinship
+        tags: []
+    - rid: 4600819629494632772
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Skinship
+        tags: []
+    - rid: 4600819629494632773
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_SpecialNight
+        tags: []
+    - rid: 4600819629494632774
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Action_Sleep
+        tags: []
+    - rid: 4600819629494632775
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632776
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632777
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632778
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632779
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632780
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632781
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632782
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632783
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632784
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632785
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632786
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632787
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632788
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632789
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632790
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632791
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632792
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632793
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632794
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632795
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632796
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632797
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632798
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632799
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632800
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632801
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632802
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632803
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632804
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632805
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632806
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632807
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632808
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632809
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632810
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632811
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632812
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632813
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632814
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632815
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632816
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632817
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632818
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632819
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632820
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632821
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632822
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632823
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632824
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632825
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632826
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632827
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632828
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632829
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632830
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632831
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632832
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []
+    - rid: 4600819629494632833
+      type: {class: LineMetadata, ns: Yarn.Unity.UnityLocalization, asm: YarnSpinner.Unity}
+      data:
+        nodeName: Prologue_Start
+        tags: []

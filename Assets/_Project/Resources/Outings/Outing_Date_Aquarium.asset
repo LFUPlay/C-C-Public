@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f42017c6742468bb71c26f0e34b95aa, type: 3}
+  m_Name: Outing_Date_Aquarium
+  m_EditorClassIdentifier: Assembly-CSharp::CC.Systems.Project.OutingDestinationSO
+  destinationId: date_aquarium
+  destinationName: "\u0E2D\u0E04\u0E27\u0E32\u0E40\u0E23\u0E35\u0E22\u0E21\u0E42\u0E25\u0E01\u0E43\u0E15\u0E49\u0E17\u0E30\u0E40\u0E25"
+  outingType: 1
+  description: "\u0E2D\u0E38\u0E42\u0E21\u0E07\u0E04\u0E4C\u0E01\u0E23\u0E30\u0E08\u0E01\u0E43\u0E15\u0E49\u0E19\u0E49\u0E33
+    \u0E1A\u0E23\u0E23\u0E22\u0E32\u0E01\u0E32\u0E28\u0E42\u0E23\u0E41\u0E21\u0E19\u0E15\u0E34\u0E01\u0E41\u0E2A\u0E07\u0E2A\u0E35\u0E1F\u0E49\u0E32
+    \u0E1D\u0E39\u0E07\u0E1B\u0E25\u0E32\u0E41\u0E25\u0E30\u0E01\u0E23\u0E30\u0E40\u0E1A\u0E19\u0E41\u0E2B\u0E27\u0E01\u0E27\u0E48\u0E32\u0E22\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E2A\u0E07\u0E1A"
+  atmosphereText: "\u0E41\u0E2A\u0E07\u0E2A\u0E30\u0E17\u0E49\u0E2D\u0E19\u0E23\u0E30\u0E25\u0E2D\u0E01\u0E04\u0E25\u0E37\u0E48\u0E19\u0E2A\u0E35\u0E04\u0E23\u0E32\u0E21\u0E2A\u0E48\u0E2D\u0E07\u0E01\u0E23\u0E30\u0E17\u0E1A\u0E43\u0E1A\u0E2B\u0E19\u0E49\u0E32
+    \u0E40\u0E2A\u0E35\u0E22\u0E07\u0E19\u0E49\u0E33\u0E44\u0E2B\u0E25\u0E40\u0E2D\u0E37\u0E48\u0E2D\u0E22\u0E0A\u0E27\u0E19\u0E43\u0E2B\u0E49\u0E43\u0E08\u0E2A\u0E07\u0E1A"
+  thumbnailIcon: {fileID: 0}
+  backgroundIllustration: {fileID: 0}
+  mapPosition: {x: 0.158, y: 0.505}
+  shortMapLabel: "\u0E2D\u0E04\u0E27\u0E32\u0E40\u0E23\u0E35\u0E22\u0E21"
+  mapPinEmoji: Q
+  mapPinIcon: {fileID: 0}
+  pinAccentColor: {r: 0, g: 0, b: 0, a: 0}
+  associatedStore: 0
+  baseCost: 120
+  companionExtraCost: 0
+  devFatigueDelta: 0
+  heroineFatigueDelta: 0
+  fatigueMultiplier: 0.5
+  affectionReward: 30
+  trustReward: 25
+  artInsightBonus: 0
+  yarnNodeName: 
+  highlightTitle: "\u0E1B\u0E23\u0E30\u0E01\u0E32\u0E22\u0E41\u0E2A\u0E07\u0E2A\u0E35\u0E04\u0E23\u0E32\u0E21\u0E43\u0E15\u0E49\u0E17\u0E49\u0E2D\u0E07\u0E17\u0E30\u0E40\u0E25"
+  highlightDescription: "\u0E41\u0E2A\u0E07\u0E2A\u0E35\u0E1F\u0E49\u0E32\u0E2A\u0E30\u0E17\u0E49\u0E2D\u0E19\u0E14\u0E27\u0E07\u0E15\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E1B\u0E23\u0E30\u0E01\u0E32\u0E22\u0E02\u0E2D\u0E07\u0E40\u0E19\u0E27\u0E35\u0E48\u0E43\u0E19\u0E2D\u0E38\u0E42\u0E21\u0E07\u0E04\u0E4C\u0E43\u0E15\u0E49\u0E19\u0E49\u0E33"

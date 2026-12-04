@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2399e99910c0ddd4c8e2182f52fbb302, type: 3}
+  m_Name: Event_Day1_BalconyTalk
+  m_EditorClassIdentifier: Assembly-CSharp::CC.Systems.Events.EventDefinitionSO
+  eventId: demo_day1_balcony
+  title: "\u0E04\u0E38\u0E22\u0E40\u0E1B\u0E34\u0E14\u0E43\u0E08\u0E23\u0E34\u0E21\u0E23\u0E30\u0E40\u0E1A\u0E35\u0E22\u0E07
+    (22:00 \u0E19.)"
+  description: "\u0E04\u0E37\u0E19\u0E41\u0E23\u0E01\u0E43\u0E15\u0E49\u0E41\u0E2A\u0E07\u0E14\u0E32\u0E27
+    \u0E17\u0E31\u0E49\u0E07\u0E04\u0E39\u0E48\u0E40\u0E1B\u0E34\u0E14\u0E43\u0E08\u0E04\u0E38\u0E22\u0E16\u0E36\u0E07\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25\u0E17\u0E35\u0E48\u0E01\u0E25\u0E49\u0E32\u0E17\u0E38\u0E48\u0E21\u0E40\u0E17\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E40\u0E01\u0E21\u0E43\u0E19\u0E1D\u0E31\u0E19"
+  priority: 96
+  isRepeatable: 0
+  repeatCooldownDays: 2
+  anyPhase: 0
+  triggerPhase: 3
+  minDay: 1
+  maxDay: 1
+  minHour: 21
+  maxHour: 24
+  minProjectProgress: 0
+  maxProjectProgress: 100
+  minAffection: 0
+  minTrust: 0
+  minHouseworkSkill: 0
+  minHeroineFatigue: 0
+  maxHeroineFatigue: 100
+  minPlayerFatigue: 0
+  maxPlayerFatigue: 100
+  minMoney: -2147483648
+  maxMoney: 2147483647
+  triggerChance: 1
+  minMorningWorkHours: 0
+  minDaysRemaining: 0
+  maxDaysRemaining: 999
+  checkPlayerGender: 0
+  requiredPlayerGender: 0
+  requiredOutfit: {fileID: 0}
+  requiredRoom: {fileID: 0}
+  requiredOwnedItems: []
+  prerequisiteEvents: []
+  eventIllustration: {fileID: 0}
+  prerequisiteEventIds: []
+  flagConditions: []
+  yarnNodeName: Event_Day1_BalconyTalk
+  eventRewards: []
+  rewardStat: 3
+  rewardAmount: 0
+  flagsToSetOnComplete: []

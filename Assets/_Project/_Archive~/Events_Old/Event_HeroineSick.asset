@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2399e99910c0ddd4c8e2182f52fbb302, type: 3}
+  m_Name: Event_HeroineSick
+  m_EditorClassIdentifier: Assembly-CSharp::CC.Systems.Events.EventDefinitionSO
+  eventId: event_heroine_sick
+  title: "\u0E44\u0E02\u0E49\u0E2B\u0E27\u0E31\u0E14\u0E08\u0E32\u0E01\u0E01\u0E32\u0E23\u0E2B\u0E31\u0E01\u0E42\u0E2B\u0E21
+    (Sick Day Caretaking)"
+  description: "\u0E19\u0E32\u0E07\u0E40\u0E2D\u0E01\u0E42\u0E2B\u0E21\u0E27\u0E32\u0E14\u0E23\u0E39\u0E1B\u0E08\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E02\u0E49\u0E15\u0E31\u0E27\u0E23\u0E49\u0E2D\u0E19
+    \u0E25\u0E38\u0E01\u0E08\u0E32\u0E01\u0E40\u0E15\u0E35\u0E22\u0E07\u0E44\u0E21\u0E48\u0E44\u0E2B\u0E27"
+  priority: 100
+  isRepeatable: 1
+  repeatCooldownDays: 4
+  anyPhase: 1
+  triggerPhase: 2
+  minDay: 1
+  maxDay: 999
+  minHour: 0
+  maxHour: 24
+  minProjectProgress: 0
+  maxProjectProgress: 100
+  minAffection: 0
+  minTrust: 0
+  minHouseworkSkill: 0
+  minHeroineFatigue: 85
+  maxHeroineFatigue: 100
+  minPlayerFatigue: 0
+  maxPlayerFatigue: 100
+  minMoney: -2147483648
+  maxMoney: 2147483647
+  triggerChance: 1
+  prerequisiteEventIds: []
+  flagConditions: []
+  eventStoryLines:
+  - speakerName: "\u0E2A\u0E16\u0E32\u0E19\u0E01\u0E32\u0E23\u0E13\u0E4C \U0001F342"
+    text: "\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E44\u0E2D\u0E40\u0E1A\u0E32\u0E46 \u0E14\u0E31\u0E07\u0E21\u0E32\u0E08\u0E32\u0E01\u0E21\u0E38\u0E21\u0E2B\u0E49\u0E2D\u0E07...
+      \u0E19\u0E49\u0E2D\u0E07\u0E40\u0E19\u0E27\u0E35\u0E48\u0E19\u0E31\u0E48\u0E07\u0E01\u0E2D\u0E14\u0E40\u0E02\u0E48\u0E32\u0E2D\u0E22\u0E39\u0E48\u0E1A\u0E19\u0E40\u0E15\u0E35\u0E22\u0E07
+      \u0E43\u0E1A\u0E2B\u0E19\u0E49\u0E32\u0E41\u0E14\u0E07\u0E01\u0E48\u0E33\u0E08\u0E32\u0E01\u0E1E\u0E34\u0E29\u0E44\u0E02\u0E49"
+  - speakerName: "\u0E40\u0E19\u0E27\u0E35\u0E48 (Navy) \U0001F338"
+    text: "\u0E2E\u0E36\u0E01... \u0E1E\u0E30... \u0E1E\u0E35\u0E48\u0E04\u0E30 \u0E2B\u0E19\u0E39\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E21\u0E32\u0E01\u0E2B\u0E23\u0E2D\u0E01
+      \u0E41\u0E04\u0E48... \u0E41\u0E04\u0E48\u0E07\u0E32\u0E19\u0E27\u0E32\u0E14\u0E21\u0E31\u0E19\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E40\u0E2A\u0E23\u0E47\u0E08..."
+  - speakerName: "\u0E40\u0E19\u0E27\u0E35\u0E48 (Navy) \U0001F338"
+    text: "\u0E2D\u0E22\u0E48\u0E32\u0E21\u0E2D\u0E07\u0E2B\u0E19\u0E39\u0E14\u0E49\u0E27\u0E22\u0E2A\u0E32\u0E22\u0E15\u0E32\u0E14\u0E38\u0E41\u0E1A\u0E1A\u0E19\u0E31\u0E49\u0E19\u0E2A\u0E34\u0E04\u0E30...
+      \u0E2B\u0E19\u0E39\u0E22\u0E2D\u0E21\u0E19\u0E2D\u0E19\u0E1E\u0E31\u0E01\u0E01\u0E47\u0E44\u0E14\u0E49
+      \u0E41\u0E15\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E02\u0E49\u0E32\u0E07\u0E46 \u0E2B\u0E19\u0E39\u0E01\u0E48\u0E2D\u0E19\u0E19\u0E30..."
+  dialogueContent: {fileID: 0}
+  rewardStat: 3
+  rewardAmount: 8
+  flagsToSetOnComplete:
+  - flagKey: cared_sick_heroine_count
+    valueToSet: 1

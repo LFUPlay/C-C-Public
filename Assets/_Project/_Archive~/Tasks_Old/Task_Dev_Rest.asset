@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac5371ea1e892bf4e88bcab36a579cd0, type: 3}
+  m_Name: Task_Dev_Rest
+  m_EditorClassIdentifier: Assembly-CSharp::CC.Systems.Project.TaskDefinitionSO
+  taskID: task_dev_rest
+  taskName: "\u0E1E\u0E31\u0E01\u0E1C\u0E48\u0E2D\u0E19\u0E14\u0E37\u0E48\u0E21\u0E01\u0E32\u0E41\u0E1F"
+  description: "\u0E1E\u0E31\u0E01\u0E1C\u0E48\u0E2D\u0E19\u0E2A\u0E31\u0E49\u0E19\u0E46
+    \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E1F\u0E37\u0E49\u0E19\u0E1F\u0E39\u0E1E\u0E25\u0E31\u0E07\u0E07\u0E32\u0E19\u0E40\u0E25\u0E47\u0E01\u0E19\u0E49\u0E2D\u0E22"
+  icon: {fileID: 0}
+  target: 0
+  category: 3
+  fatigueCost: -15
+  progressYield: 0
+  moneyYield: 0
+  affectionChange: 0
+  houseworkSkillGain: 0
+  minAffectionRequired: 0
+  minHouseworkSkillRequired: 0
